@@ -1,4 +1,4 @@
-# github-guide-01
+# github-guide
 
 # How to Use GitHub
 
